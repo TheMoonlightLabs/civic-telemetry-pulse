@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>CivicPulse Live Public Telemetry</title>
+    <link>https://themoonlightlabs.github.io/civic-telemetry-pulse/</link>
+    <description>Real-time open civic telemetry feed covering energy grid carbon intensity, extreme weather warnings, and seismic hazards for journalists and civic watchdogs.</description>
+    <language>en-us</language>
+    <lastBuildDate>Sun, 27 Dec 2026 04:30:00 GMT</lastBuildDate>
+    <atom:link href="https://themoonlightlabs.github.io/civic-telemetry-pulse/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Grid Carbon Intensity: 40 gCO2/kWh (low)</title>
+      <description>UK National Grid ESO reports carbon intensity of 40 gCO2/kWh. Clean grid status: CLEAN (&lt;=100g).</description>
+      <pubDate>Sun, 27 Dec 2026 04:30:00 GMT</pubDate>
+      <guid isPermaLink="false">civic-grid-2026-12-27T04:00Z</guid>
+    </item>
+    <item>
+      <title>Generation Mix: 89.8% Zero-Carbon Electricity</title>
+      <description>Clean generation accounts for 89.8% of total supply (Wind: 69.9%, Nuclear: 18.5%, Biomass: 1.4%). Fossil fuel share: 8.1%.</description>
+      <pubDate>Sun, 27 Dec 2026 04:30:00 GMT</pubDate>
+      <guid isPermaLink="false">civic-genmix-2026-12-27T04:00Z</guid>
+    </item>
+    <item>
+      <title>Seismic Alert: M7.1 - East of Hokkaido, Japan</title>
+      <description>Significant earthquake detected: Magnitude 7.1 at East of Hokkaido, Japan. Depth: 79.7km. Tsunami warning flag evaluated.</description>
+      <pubDate>Sun, 27 Dec 2026 04:30:00 GMT</pubDate>
+      <guid isPermaLink="false">us7000u727</guid>
+    </item>
+  </channel>
+</rss>
