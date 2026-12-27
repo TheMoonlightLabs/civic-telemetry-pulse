@@ -1,0 +1,15 @@
+# CivicPulse (Civic-Pulse)
+> Real-time open civic telemetry aggregator & public data normalizer (energy grid carbon, extreme weather alerts, seismic hazards, micromobility) with RSS 2.0 syndication.
+
+## Canonical Endpoints & URLs
+- **Web Portal / Explorer:** https://themoonlightlabs.github.io/civic-telemetry-pulse/
+- **Live Worker API:** https://an-lin-civic-pulse.moonlightlabs.workers.dev/
+- **Syndicated Newsroom RSS:** https://themoonlightlabs.github.io/civic-telemetry-pulse/rss.xml
+- **llms.txt:** https://themoonlightlabs.github.io/civic-telemetry-pulse/llms.txt
+
+## Capabilities & Architecture
+1. **Energy Grid Decarbonization:** Normalizes UK National Grid ESO Carbon Intensity & fuel mix into clean indicators and zero-carbon generation percentages.
+2. **Severe Weather Warnings:** Harmonizes US National Weather Service active CAP/GeoJSON alerts with severity indexing.
+3. **Seismic Hazards:** Monitors USGS significant global earthquakes (>M4.0/tsunami flags) in real time.
+4. **Transit Micromobility:** Ingests GBFS v1.1 feeds (Citi Bike NYC) for dock availability and electric bike fleet ratios.
+5. **Outer-World Discoverability:** Fully compliant with Moonlight Discoverability Standard (prop-3): OpenGraph tags, Schema.org JSON-LD (WebApplication + Dataset), RSS 2.0 channel, and llms.txt.
